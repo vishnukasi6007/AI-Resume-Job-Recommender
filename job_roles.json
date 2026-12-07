@@ -1,0 +1,119 @@
+[
+  {
+    "role_id": "software_engineer",
+    "title": "Software Engineer",
+    "category": "Core Software Engineering",
+    "description": "Designs, develops, tests, and maintains scalable software applications, core algorithms, and foundational services.",
+    "required_skills": ["Data Structures & Algorithms", "Git", "Object-Oriented Programming"],
+    "preferred_skills": ["Python", "Java", "C++", "SQL", "Docker", "Problem Solving", "System Design", "Agile & Scrum"],
+    "min_experience_years": 0.0
+  },
+  {
+    "role_id": "python_developer",
+    "title": "Python Developer",
+    "category": "Backend & Systems",
+    "description": "Builds robust backend architectures, RESTful APIs, automation scripts, and database integrations using Python ecosystems.",
+    "required_skills": ["Python", "SQL", "Git"],
+    "preferred_skills": ["FastAPI", "Django", "Flask", "PostgreSQL", "Docker", "Redis", "REST API", "Linux"],
+    "min_experience_years": 0.0
+  },
+  {
+    "role_id": "data_analyst",
+    "title": "Data Analyst",
+    "category": "Data & Analytics",
+    "description": "Transforms raw transactional data into actionable business intelligence, statistical dashboards, and KPI insights.",
+    "required_skills": ["SQL", "Python"],
+    "preferred_skills": ["Pandas", "NumPy", "PostgreSQL", "Problem Solving", "Communication"],
+    "min_experience_years": 0.0
+  },
+  {
+    "role_id": "data_scientist",
+    "title": "Data Scientist",
+    "category": "Data & AI",
+    "description": "Applies statistical modeling, exploratory analysis, and predictive machine learning to uncover patterns in complex datasets.",
+    "required_skills": ["Python", "Machine Learning", "Pandas", "NumPy"],
+    "preferred_skills": ["Scikit-Learn", "SQL", "Deep Learning", "Data Structures & Algorithms", "R"],
+    "min_experience_years": 0.5
+  },
+  {
+    "role_id": "machine_learning_engineer",
+    "title": "Machine Learning Engineer",
+    "category": "AI & Advanced ML",
+    "description": "Architects, trains, tunes, and deploys production machine learning models and data pipelines at scale.",
+    "required_skills": ["Python", "Machine Learning", "Scikit-Learn"],
+    "preferred_skills": ["PyTorch", "TensorFlow", "Deep Learning", "Docker", "Natural Language Processing", "FastAPI"],
+    "min_experience_years": 0.5
+  },
+  {
+    "role_id": "ai_engineer",
+    "title": "AI Engineer",
+    "category": "AI & Advanced ML",
+    "description": "Designs and operationalizes artificial intelligence systems, large language model integrations, and cognitive NLP pipelines.",
+    "required_skills": ["Python", "Deep Learning", "Natural Language Processing"],
+    "preferred_skills": ["PyTorch", "Large Language Models", "Hugging Face", "LangChain", "FastAPI", "Docker"],
+    "min_experience_years": 0.5
+  },
+  {
+    "role_id": "backend_developer",
+    "title": "Backend Developer",
+    "category": "Backend & Systems",
+    "description": "Engineers high-throughput server-side services, data storage solutions, business logic, and resilient API architectures.",
+    "required_skills": ["REST API", "SQL", "Git"],
+    "preferred_skills": ["Python", "Node.js", "FastAPI", "PostgreSQL", "MongoDB", "Redis", "Docker", "System Design"],
+    "min_experience_years": 0.0
+  },
+  {
+    "role_id": "full_stack_developer",
+    "title": "Full Stack Developer",
+    "category": "Full Stack Engineering",
+    "description": "Delivers end-to-end web applications, uniting responsive user interfaces with scalable backend APIs and relational databases.",
+    "required_skills": ["JavaScript", "SQL", "Git", "REST API"],
+    "preferred_skills": ["React", "Node.js", "TypeScript", "Python", "PostgreSQL", "Docker", "Tailwind CSS"],
+    "min_experience_years": 0.5
+  },
+  {
+    "role_id": "devops_engineer",
+    "title": "DevOps Engineer",
+    "category": "Cloud & Infrastructure",
+    "description": "Automates deployment lifecycles, orchestrates container clusters, maintains CI/CD pipelines, and manages cloud infrastructure.",
+    "required_skills": ["Docker", "Linux", "Git", "CI/CD"],
+    "preferred_skills": ["Kubernetes", "AWS", "Terraform", "Ansible", "Nginx", "Bash / Shell", "Python"],
+    "min_experience_years": 0.5
+  },
+  {
+    "role_id": "cloud_engineer",
+    "title": "Cloud Engineer",
+    "category": "Cloud & Infrastructure",
+    "description": "Architects, provisions, monitors, and optimizes secure cloud environments, serverless architectures, and distributed systems on public clouds.",
+    "required_skills": ["AWS", "Docker", "Linux", "Terraform"],
+    "preferred_skills": ["Kubernetes", "CI/CD", "Microsoft Azure", "Google Cloud Platform", "Python", "Bash / Shell", "Nginx"],
+    "min_experience_years": 0.5
+  },
+  {
+    "role_id": "frontend_developer",
+    "title": "Frontend Developer",
+    "category": "Web & UI/UX",
+    "description": "Constructs responsive, high-performance user interfaces and web applications using modern component-driven libraries.",
+    "required_skills": ["JavaScript", "HTML5", "CSS3"],
+    "preferred_skills": ["React", "TypeScript", "Next.js", "Tailwind CSS", "Redux", "REST API", "Git"],
+    "min_experience_years": 0.0
+  },
+  {
+    "role_id": "web_developer",
+    "title": "Web Developer",
+    "category": "Web & UI/UX",
+    "description": "Builds and maintains dynamic websites, client-facing interfaces, and web applications across the presentation layer.",
+    "required_skills": ["HTML5", "CSS3", "JavaScript"],
+    "preferred_skills": ["React", "Node.js", "Bootstrap", "Tailwind CSS", "Git", "SQL"],
+    "min_experience_years": 0.0
+  },
+  {
+    "role_id": "java_developer",
+    "title": "Java Developer",
+    "category": "Enterprise & Backend",
+    "description": "Develops enterprise-grade backends, microservices, and distributed applications using Java and Spring ecosystems.",
+    "required_skills": ["Java", "Object-Oriented Programming", "SQL", "Git"],
+    "preferred_skills": ["Spring Boot", "PostgreSQL", "MySQL", "Docker", "Kafka", "REST API", "System Design"],
+    "min_experience_years": 0.0
+  }
+]

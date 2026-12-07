@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Screening & Job Recommendation</title>
+    <meta name="description" content="AI-powered ATS screening and career recommendation platform.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <h1>AI Resume Pro</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" onclick="resetApp()">Home</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main id="main-content">
+            <!-- Landing / Upload Section -->
+            <section id="upload-section" class="active-section">
+                <div class="hero">
+                    <h2 class="gradient-text">Unlock Your Career Potential</h2>
+                    <p>Our advanced AI analyzes your resume against industry benchmarks, calculates ATS match scores, and recommends your next big role.</p>
+                </div>
+                
+                <div class="upload-card glass-panel">
+                    <div class="upload-area" id="drop-zone">
+                        <div class="upload-icon">📄</div>
+                        <h3>Upload your Resume</h3>
+                        <p>Drag & drop or click to select</p>
+                        <p class="text-sm text-gray">Supports PDF and DOCX</p>
+                        <input type="file" id="resume-upload" accept=".pdf,.docx" hidden>
+                        <button class="btn-primary" onclick="document.getElementById('resume-upload').click()">Browse Files</button>
+                    </div>
+                    <div id="file-info" class="hidden">
+                        <div class="file-details">
+                            <span id="file-name">filename.pdf</span>
+                            <button class="btn-icon" onclick="clearFile()">✕</button>
+                        </div>
+                        <button id="analyze-btn" class="btn-primary w-full" onclick="analyzeResume()">Analyze Resume</button>
+                    </div>
+                    <div id="loading-state" class="hidden">
+                        <div class="spinner"></div>
+                        <p>AI is analyzing your resume...</p>
+                    </div>
+                    <div id="error-message" class="error-text hidden"></div>
+                </div>
+            </section>
+
+            <!-- Dashboard Section -->
+            <section id="dashboard-section" class="hidden">
+                <div class="dashboard-header">
+                    <h2>Candidate Profile</h2>
+                    <button class="btn-secondary" onclick="resetApp()">New Upload</button>
+                </div>
+                
+                <div class="dashboard-grid">
+                    <!-- Profile Summary -->
+                    <div class="glass-panel profile-card">
+                        <h3>Overview</h3>
+                        <div class="profile-header">
+                            <div class="avatar" id="candidate-initials">?</div>
+                            <div>
+                                <h4 id="candidate-name">Loading...</h4>
+                                <p id="candidate-contact" class="text-gray"></p>
+                            </div>
+                        </div>
+                        <p id="candidate-summary" class="summary-text"></p>
+                    </div>
+
+                    <!-- Skills Matrix -->
+                    <div class="glass-panel skills-card">
+                        <h3>Extracted Skills</h3>
+                        <div id="skills-container" class="skills-layout">
+                            <!-- Skill categories injected here -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <!-- Education & Experience -->
+                    <div class="glass-panel experience-card">
+                        <h3>Experience & Education</h3>
+                        <div class="timeline" id="experience-timeline">
+                            <!-- Experience injected here -->
+                        </div>
+                    </div>
+
+                    <!-- Recommendations -->
+                    <div class="glass-panel recommendations-card">
+                        <h3>Recommended Roles</h3>
+                        <div id="recommendations-container" class="recommendations-list">
+                            <div class="spinner-small"></div> Loading recommendations...
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- ATS Match Section (for a selected role) -->
+                <div class="glass-panel ats-card mt-4 hidden" id="ats-section">
+                    <h3>ATS Match Analysis: <span id="ats-role-title" class="gradient-text"></span></h3>
+                    <div class="match-grid">
+                        <div class="score-circle">
+                            <svg viewBox="0 0 36 36" class="circular-chart">
+                                <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                <path id="score-path" class="circle" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                <text x="18" y="20.5" class="percentage" id="score-text">0%</text>
+                            </svg>
+                            <div id="match-tier" class="tier-badge">Calculating</div>
+                        </div>
+                        <div class="match-details">
+                            <div class="detail-group">
+                                <h4>✅ Matching Skills</h4>
+                                <div id="matching-skills" class="skill-tags match-tags"></div>
+                            </div>
+                            <div class="detail-group">
+                                <h4>❌ Missing Required Skills</h4>
+                                <div id="missing-skills" class="skill-tags missing-tags"></div>
+                            </div>
+                            <p id="match-reasoning" class="reasoning-text"></p>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+    
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

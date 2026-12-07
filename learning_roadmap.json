@@ -1,0 +1,488 @@
+{
+  "Python": {
+    "skill": "Python",
+    "category": "languages",
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "recommended_order": 1,
+    "estimated_hours": 30,
+    "suggested_project": "Build CLI automation scripts and data processing utilities."
+  },
+  "SQL": {
+    "skill": "SQL",
+    "category": "languages",
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "recommended_order": 1,
+    "estimated_hours": 25,
+    "suggested_project": "Design relational database schemas and write complex multi-table analytical queries."
+  },
+  "Git": {
+    "skill": "Git",
+    "category": "cloud_devops",
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "recommended_order": 1,
+    "estimated_hours": 15,
+    "suggested_project": "Set up a GitHub repository with feature branching, PR reviews, and merge conflict resolution."
+  },
+  "Data Structures & Algorithms": {
+    "skill": "Data Structures & Algorithms",
+    "category": "core_cs_ai",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Python"],
+    "recommended_order": 2,
+    "estimated_hours": 50,
+    "suggested_project": "Implement balanced trees, graph traversals, and dynamic programming algorithms."
+  },
+  "Object-Oriented Programming": {
+    "skill": "Object-Oriented Programming",
+    "category": "core_cs_ai",
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "recommended_order": 1,
+    "estimated_hours": 20,
+    "suggested_project": "Design a domain model using encapsulation, inheritance, polymorphism, and SOLID principles."
+  },
+  "FastAPI": {
+    "skill": "FastAPI",
+    "category": "frameworks_libraries",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Python", "REST API"],
+    "recommended_order": 3,
+    "estimated_hours": 30,
+    "suggested_project": "Build an asynchronous CRUD REST API with Pydantic validation, dependency injection, and JWT auth."
+  },
+  "Django": {
+    "skill": "Django",
+    "category": "frameworks_libraries",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Python", "SQL"],
+    "recommended_order": 3,
+    "estimated_hours": 40,
+    "suggested_project": "Develop a full-stack web application with Django ORM, authentication, and REST framework (DRF)."
+  },
+  "Flask": {
+    "skill": "Flask",
+    "category": "frameworks_libraries",
+    "difficulty": "Beginner",
+    "prerequisites": ["Python"],
+    "recommended_order": 2,
+    "estimated_hours": 20,
+    "suggested_project": "Develop a lightweight microservice with routing, template rendering, and SQLite integration."
+  },
+  "REST API": {
+    "skill": "REST API",
+    "category": "frameworks_libraries",
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "recommended_order": 1,
+    "estimated_hours": 15,
+    "suggested_project": "Design and document stateless RESTful endpoints following standard HTTP methods and status codes."
+  },
+  "PostgreSQL": {
+    "skill": "PostgreSQL",
+    "category": "databases",
+    "difficulty": "Intermediate",
+    "prerequisites": ["SQL"],
+    "recommended_order": 2,
+    "estimated_hours": 25,
+    "suggested_project": "Configure relational tables, B-tree indexes, foreign keys, transactions, and JSONB fields."
+  },
+  "MySQL": {
+    "skill": "MySQL",
+    "category": "databases",
+    "difficulty": "Intermediate",
+    "prerequisites": ["SQL"],
+    "recommended_order": 2,
+    "estimated_hours": 20,
+    "suggested_project": "Deploy a relational schema and analyze query execution plans using EXPLAIN."
+  },
+  "MongoDB": {
+    "skill": "MongoDB",
+    "category": "databases",
+    "difficulty": "Intermediate",
+    "prerequisites": [],
+    "recommended_order": 2,
+    "estimated_hours": 25,
+    "suggested_project": "Build a document-based application storing and indexing JSON documents with PyMongo/Mongoose."
+  },
+  "Redis": {
+    "skill": "Redis",
+    "category": "databases",
+    "difficulty": "Intermediate",
+    "prerequisites": [],
+    "recommended_order": 2,
+    "estimated_hours": 15,
+    "suggested_project": "Implement an API response caching layer, TTL expiration, and distributed rate limiting."
+  },
+  "Docker": {
+    "skill": "Docker",
+    "category": "cloud_devops",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Linux"],
+    "recommended_order": 2,
+    "estimated_hours": 25,
+    "suggested_project": "Write multi-stage Dockerfiles and deploy a multi-container stack with Docker Compose."
+  },
+  "Linux": {
+    "skill": "Linux",
+    "category": "cloud_devops",
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "recommended_order": 1,
+    "estimated_hours": 20,
+    "suggested_project": "Manage server processes, environment variables, user permissions, and network sockets in bash."
+  },
+  "Bash / Shell": {
+    "skill": "Bash / Shell",
+    "category": "languages",
+    "difficulty": "Beginner",
+    "prerequisites": ["Linux"],
+    "recommended_order": 2,
+    "estimated_hours": 15,
+    "suggested_project": "Write automation scripts for server log rotation, backups, and health monitoring."
+  },
+  "Kubernetes": {
+    "skill": "Kubernetes",
+    "category": "cloud_devops",
+    "difficulty": "Advanced",
+    "prerequisites": ["Docker", "Linux"],
+    "recommended_order": 4,
+    "estimated_hours": 45,
+    "suggested_project": "Deploy and manage containerized services using Pods, Deployments, Services, and Ingress."
+  },
+  "CI/CD": {
+    "skill": "CI/CD",
+    "category": "cloud_devops",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Git", "Docker"],
+    "recommended_order": 3,
+    "estimated_hours": 20,
+    "suggested_project": "Create a GitHub Actions pipeline that lints, tests, builds Docker images, and deploys."
+  },
+  "AWS": {
+    "skill": "AWS",
+    "category": "cloud_devops",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Linux"],
+    "recommended_order": 3,
+    "estimated_hours": 40,
+    "suggested_project": "Deploy scalable architecture using EC2, S3, RDS, IAM, and Lambda serverless functions."
+  },
+  "Terraform": {
+    "skill": "Terraform",
+    "category": "cloud_devops",
+    "difficulty": "Intermediate",
+    "prerequisites": ["AWS"],
+    "recommended_order": 4,
+    "estimated_hours": 30,
+    "suggested_project": "Write reusable HCL modules to provision VPCs, security groups, and cloud database instances."
+  },
+  "Ansible": {
+    "skill": "Ansible",
+    "category": "cloud_devops",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Linux"],
+    "recommended_order": 3,
+    "estimated_hours": 20,
+    "suggested_project": "Write idempotent playbooks to automate web server and database installation."
+  },
+  "Nginx": {
+    "skill": "Nginx",
+    "category": "cloud_devops",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Linux"],
+    "recommended_order": 2,
+    "estimated_hours": 15,
+    "suggested_project": "Configure reverse proxy routing, SSL/TLS certificates, load balancing, and rate limiting."
+  },
+  "JavaScript": {
+    "skill": "JavaScript",
+    "category": "languages",
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "recommended_order": 1,
+    "estimated_hours": 30,
+    "suggested_project": "Build interactive browser components with ES6+ syntax, Promises, and fetch API."
+  },
+  "TypeScript": {
+    "skill": "TypeScript",
+    "category": "languages",
+    "difficulty": "Intermediate",
+    "prerequisites": ["JavaScript"],
+    "recommended_order": 2,
+    "estimated_hours": 25,
+    "suggested_project": "Add static types, generics, and custom interfaces to an existing JavaScript project."
+  },
+  "HTML5": {
+    "skill": "HTML5",
+    "category": "languages",
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "recommended_order": 1,
+    "estimated_hours": 10,
+    "suggested_project": "Structure accessible, semantic landing pages with forms, tables, and media elements."
+  },
+  "CSS3": {
+    "skill": "CSS3",
+    "category": "languages",
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "recommended_order": 1,
+    "estimated_hours": 15,
+    "suggested_project": "Style responsive layouts using Flexbox, CSS Grid, media queries, and animations."
+  },
+  "React": {
+    "skill": "React",
+    "category": "frameworks_libraries",
+    "difficulty": "Intermediate",
+    "prerequisites": ["JavaScript", "HTML5", "CSS3"],
+    "recommended_order": 2,
+    "estimated_hours": 35,
+    "suggested_project": "Build a component-driven Single Page Application with useState, useEffect, and custom hooks."
+  },
+  "Next.js": {
+    "skill": "Next.js",
+    "category": "frameworks_libraries",
+    "difficulty": "Intermediate",
+    "prerequisites": ["React", "TypeScript"],
+    "recommended_order": 3,
+    "estimated_hours": 30,
+    "suggested_project": "Build an SEO-optimized web application with App Router, SSR, and API routes."
+  },
+  "Tailwind CSS": {
+    "skill": "Tailwind CSS",
+    "category": "frameworks_libraries",
+    "difficulty": "Beginner",
+    "prerequisites": ["CSS3"],
+    "recommended_order": 2,
+    "estimated_hours": 15,
+    "suggested_project": "Design a modern responsive dashboard interface using utility classes."
+  },
+  "Redux": {
+    "skill": "Redux",
+    "category": "frameworks_libraries",
+    "difficulty": "Intermediate",
+    "prerequisites": ["React"],
+    "recommended_order": 3,
+    "estimated_hours": 20,
+    "suggested_project": "Implement global state management using Redux Toolkit slices and async thunks."
+  },
+  "Node.js": {
+    "skill": "Node.js",
+    "category": "frameworks_libraries",
+    "difficulty": "Intermediate",
+    "prerequisites": ["JavaScript"],
+    "recommended_order": 2,
+    "estimated_hours": 30,
+    "suggested_project": "Build an Express.js REST API with middleware, authentication, and file uploads."
+  },
+  "Bootstrap": {
+    "skill": "Bootstrap",
+    "category": "frameworks_libraries",
+    "difficulty": "Beginner",
+    "prerequisites": ["CSS3"],
+    "recommended_order": 1,
+    "estimated_hours": 10,
+    "suggested_project": "Construct responsive grid layouts and navbar components using Bootstrap classes."
+  },
+  "Java": {
+    "skill": "Java",
+    "category": "languages",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Object-Oriented Programming"],
+    "recommended_order": 1,
+    "estimated_hours": 40,
+    "suggested_project": "Build a robust enterprise backend application using Java Collections, Streams, and concurrency."
+  },
+  "Spring Boot": {
+    "skill": "Spring Boot",
+    "category": "frameworks_libraries",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Java", "SQL"],
+    "recommended_order": 3,
+    "estimated_hours": 45,
+    "suggested_project": "Develop microservices with Spring Web, Spring Data JPA, and Spring Security."
+  },
+  "C++": {
+    "skill": "C++",
+    "category": "languages",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Object-Oriented Programming"],
+    "recommended_order": 2,
+    "estimated_hours": 45,
+    "suggested_project": "Build high-performance algorithmic modules with pointers, references, and STL containers."
+  },
+  "Pandas": {
+    "skill": "Pandas",
+    "category": "frameworks_libraries",
+    "difficulty": "Beginner",
+    "prerequisites": ["Python"],
+    "recommended_order": 2,
+    "estimated_hours": 25,
+    "suggested_project": "Perform exploratory data analysis, handle missing values, and group aggregations on CSV/Parquet data."
+  },
+  "NumPy": {
+    "skill": "NumPy",
+    "category": "frameworks_libraries",
+    "difficulty": "Beginner",
+    "prerequisites": ["Python"],
+    "recommended_order": 2,
+    "estimated_hours": 20,
+    "suggested_project": "Execute vector operations, broadcasting, and matrix linear algebra transformations."
+  },
+  "Machine Learning": {
+    "skill": "Machine Learning",
+    "category": "core_cs_ai",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Python", "NumPy", "Pandas"],
+    "recommended_order": 3,
+    "estimated_hours": 50,
+    "suggested_project": "Train, evaluate, and tune classification and regression models with cross-validation."
+  },
+  "Scikit-Learn": {
+    "skill": "Scikit-Learn",
+    "category": "frameworks_libraries",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Python", "Machine Learning"],
+    "recommended_order": 3,
+    "estimated_hours": 30,
+    "suggested_project": "Build automated ML pipelines with feature scaling, encoders, and hyperparameter grid search."
+  },
+  "Deep Learning": {
+    "skill": "Deep Learning",
+    "category": "core_cs_ai",
+    "difficulty": "Advanced",
+    "prerequisites": ["Python", "Machine Learning"],
+    "recommended_order": 4,
+    "estimated_hours": 55,
+    "suggested_project": "Build and train feedforward, CNN, and LSTM neural networks with backpropagation."
+  },
+  "PyTorch": {
+    "skill": "PyTorch",
+    "category": "frameworks_libraries",
+    "difficulty": "Advanced",
+    "prerequisites": ["Python", "Deep Learning"],
+    "recommended_order": 4,
+    "estimated_hours": 45,
+    "suggested_project": "Implement custom PyTorch neural network modules, loss functions, and GPU training loops."
+  },
+  "TensorFlow": {
+    "skill": "TensorFlow",
+    "category": "frameworks_libraries",
+    "difficulty": "Advanced",
+    "prerequisites": ["Python", "Deep Learning"],
+    "recommended_order": 4,
+    "estimated_hours": 45,
+    "suggested_project": "Build Keras sequential models and deploy them via TensorFlow Serving."
+  },
+  "Natural Language Processing": {
+    "skill": "Natural Language Processing",
+    "category": "core_cs_ai",
+    "difficulty": "Advanced",
+    "prerequisites": ["Python", "Machine Learning"],
+    "recommended_order": 4,
+    "estimated_hours": 40,
+    "suggested_project": "Implement tokenization, TF-IDF vectorization, sentiment analysis, and named entity recognition."
+  },
+  "Large Language Models": {
+    "skill": "Large Language Models",
+    "category": "core_cs_ai",
+    "difficulty": "Advanced",
+    "prerequisites": ["Python", "Natural Language Processing"],
+    "recommended_order": 5,
+    "estimated_hours": 40,
+    "suggested_project": "Implement parameter-efficient fine-tuning (PEFT/LoRA) and structured prompt chains."
+  },
+  "Hugging Face": {
+    "skill": "Hugging Face",
+    "category": "frameworks_libraries",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Python", "PyTorch"],
+    "recommended_order": 4,
+    "estimated_hours": 25,
+    "suggested_project": "Fine-tune a pretrained BERT transformer model for domain-specific text classification."
+  },
+  "LangChain": {
+    "skill": "LangChain",
+    "category": "frameworks_libraries",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Python"],
+    "recommended_order": 4,
+    "estimated_hours": 25,
+    "suggested_project": "Construct a Retrieval-Augmented Generation (RAG) QA system with vector embeddings."
+  },
+  "System Design": {
+    "skill": "System Design",
+    "category": "core_cs_ai",
+    "difficulty": "Advanced",
+    "prerequisites": ["REST API", "SQL", "Docker"],
+    "recommended_order": 4,
+    "estimated_hours": 40,
+    "suggested_project": "Design a high-throughput, distributed URL shortener or feed system handling 100k QPS."
+  },
+  "Kafka": {
+    "skill": "Kafka",
+    "category": "cloud_devops",
+    "difficulty": "Advanced",
+    "prerequisites": ["Java", "Docker"],
+    "recommended_order": 4,
+    "estimated_hours": 30,
+    "suggested_project": "Build an event-driven pub/sub streaming architecture with producer-consumer partitions."
+  },
+  "Microsoft Azure": {
+    "skill": "Microsoft Azure",
+    "category": "cloud_devops",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Linux"],
+    "recommended_order": 3,
+    "estimated_hours": 35,
+    "suggested_project": "Deploy and monitor web apps with Azure App Services and Azure SQL database."
+  },
+  "Google Cloud Platform": {
+    "skill": "Google Cloud Platform",
+    "category": "cloud_devops",
+    "difficulty": "Intermediate",
+    "prerequisites": ["Linux"],
+    "recommended_order": 3,
+    "estimated_hours": 35,
+    "suggested_project": "Deploy containerized applications to Cloud Run and run SQL queries in BigQuery."
+  },
+  "Problem Solving": {
+    "skill": "Problem Solving",
+    "category": "soft_skills",
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "recommended_order": 1,
+    "estimated_hours": 20,
+    "suggested_project": "Analyze business requirements and structure problem-solving edge cases systematically."
+  },
+  "Agile & Scrum": {
+    "skill": "Agile & Scrum",
+    "category": "soft_skills",
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "recommended_order": 1,
+    "estimated_hours": 10,
+    "suggested_project": "Practice sprint backlog refinement, user story estimation, and standup reporting."
+  },
+  "Communication": {
+    "skill": "Communication",
+    "category": "soft_skills",
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "recommended_order": 1,
+    "estimated_hours": 10,
+    "suggested_project": "Write technical architecture RFC proposals and deliver a system demo presentation."
+  },
+  "R": {
+    "skill": "R",
+    "category": "languages",
+    "difficulty": "Intermediate",
+    "prerequisites": [],
+    "recommended_order": 2,
+    "estimated_hours": 30,
+    "suggested_project": "Perform statistical inference, hypothesis testing, and data visualization using ggplot2."
+  }
+}
